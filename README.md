@@ -6,3 +6,4 @@ A Monte Carlo simulation follows five steps: define the input range, draw random
 |---|---|
 | [01_pi_estimation](01_pi_estimation) | Estimating π by random sampling |
 | [02_integration](02_integration) | Mean-value Monte Carlo integration |
+| [03_birthday_problem](03_birthday_problem) | Birthday problem: exact probability against simulation |
